@@ -7,3 +7,16 @@
 ### tsp
 
 ### center
+
+## GUI - Test & problems
+
+### common promblems
+
+### algo test images
+
+## libaries and installsion requirements 
+
+### libaries
+
+### how to download
+
