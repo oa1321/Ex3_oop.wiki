@@ -30,6 +30,45 @@ cant press things - probbly the gui didnt finished an algo or you didnt closed a
 
 ### algo test images
 
+python times- 
+
+100 nodes-
+
+    shortest path -  0.0037876999999999997 sec
+    center - 0.15819149999999998 sec
+    tsp - 0.2513229 sec
+
+1000 nodes-
+
+    shortest path - 0.13388509999999998 sec
+    center -  160.54462949999999
+    tsp - 213.672673 sec
+
+5000 nodes - 
+    shortest path - 2.9019657 sec
+    center - a lot
+    tsp - a lot
+10000 nodes-
+
+    shortest path - 11.3092824 sec
+    center - a lot
+    tsp - a lot
+50000 nodes-
+
+    shortest path - 416.26432090000003 sec
+    center - a lot
+    tsp - a lot
+100000 nodes-
+
+    shortest path - 1302.45940003 sec
+    center - a lot
+    tsp - a lot
+1000000 nodes-
+
+    shortest path - a lot 
+    center - a lot
+    tsp - a lot
+
 sp test graph - 
 
 [[https://github.com/oa1321/Ex3_oop/blob/1ad7e68dea155337ce6dbb5ce9a416001e21e1a3/sp.png|alt=octocat]]
